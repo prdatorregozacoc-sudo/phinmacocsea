@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Settings and Privacy | Cagayan De Oro College School Event Hub</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="admin-dashboard.html">
+        <span class="brand-mark"><img src="../logo_college.png" alt="Cagayan De Oro College logo" class="brand-logo" /></span>
+        <span class="brand-copy"><strong>Cagayan De Oro College</strong><small>Events and Activities</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Portal navigation">
+        <a class="nav-link" href="admin-dashboard.html">Home</a>
+        <a class="nav-link" href="create-event.html">Create Event</a>
+        <a class="nav-link" href="events-admin.html">View Events</a>
+        <a class="nav-link" href="manage-users.html">Manage Users</a>
+        <a class="nav-link active" href="settings.html">Settings and Privacy</a>
+        <a class="nav-link" href="about.html">About Us</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button button-ghost" href="../login.html">Log Out</a>
+      </div>
+    </header>
+
+    <main class="section-block">
+      <p class="breadcrumb">Portal / Settings and Privacy</p>
+      <div class="section-heading">
+        <h1>Account settings and privacy</h1>
+        <p>
+          Review profile information, access preferences, and portal responsibilities in one
+          organized location.
+        </p>
+      </div>
+
+      <div class="settings-grid settings-grid-wide">
+        <section class="settings-card settings-card-large">
+          <p class="breadcrumb">Profile</p>
+          <h2>Account details</h2>
+          <div class="form-grid settings-form-grid">
+            <label class="form-field">
+              <span>Username</span>
+              <input type="text" value="Astro" />
+            </label>
+            <label class="form-field">
+              <span>Email</span>
+              <input type="email" value="prda.torregoza.coc@phinmaed.com" />
+            </label>
+            <label class="form-field" style="grid-column: 1 / -1;">
+              <span>Bio</span>
+              <textarea>Administrative portal user for Cagayan De Oro College events and activities.</textarea>
+            </label>
+          </div>
+          <div class="card-actions">
+            <a class="button button-primary" href="admin-dashboard.html">Update Profile</a>
+            <a class="button button-secondary" href="admin-dashboard.html">Save Changes</a>
+          </div>
+        </section>
+
+        <section class="settings-card">
+          <p class="breadcrumb">Privacy</p>
+          <h2>Account and data</h2>
+          <ul class="privacy-list">
+            <li><span class="privacy-icon">A</span><span>Event reminders are displayed through the portal pages.</span></li>
+            <li><span class="privacy-icon">B</span><span>Account information remains part of the school portal.</span></li>
+            <li><span class="privacy-icon">C</span><span>Use Log Out after each session to close access properly.</span></li>
+          </ul>
+        </section>
+
+        <section class="settings-card">
+          <p class="breadcrumb">Role access</p>
+          <h2>Portal paths</h2>
+          <p class="card-copy">
+            Your account is currently identified as an administrator profile. Use the portal path
+            below to continue to the admin home page.
+          </p>
+          <div class="role-summary">
+            <span class="role-badge admin">Admin</span>
+            <strong>Admin Portal Access</strong>
+            <a class="button button-secondary" href="admin-dashboard.html">Admin Home</a>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
+
+
+

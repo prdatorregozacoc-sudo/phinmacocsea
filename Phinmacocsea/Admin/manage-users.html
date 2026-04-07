@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Users | Cagayan De Oro College School Event Hub</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="admin-dashboard.html">
+        <span class="brand-mark"><img src="../logo_college.png" alt="Cagayan De Oro College logo" class="brand-logo" /></span>
+        <span class="brand-copy"><strong>Cagayan De Oro College</strong><small>Events and Activities</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Admin navigation">
+        <a class="nav-link" href="admin-dashboard.html">Home</a>
+        <a class="nav-link" href="create-event.html">Create Event</a>
+        <a class="nav-link" href="events-admin.html">View Events</a>
+        <a class="nav-link active" href="manage-users.html">Manage Users</a>
+        <a class="nav-link" href="settings.html">Settings and Privacy</a>
+        <a class="nav-link" href="about.html">About Us</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button button-ghost" href="../login.html">Log Out</a>
+      </div>
+    </header>
+
+    <main class="section-block">
+      <p class="breadcrumb">Admin Portal / Manage Users</p>
+      <div class="section-heading">
+        <h1>Registered users</h1>
+      </div>
+
+      <div class="toolbar">
+        <div class="field" style="min-width: 240px;">
+          <span>Search Users</span>
+          <input type="text" placeholder="Search by username or email" />
+        </div>
+      </div>
+
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>User</th>
+            <th>Email</th>
+            <th>Role</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Astro</td>
+            <td>prda.torregoza.coc@phinmaed.com</td>
+            <td><span class="role-badge admin">Admin</span></td>
+            <td>Active</td>
+            <td><span class="button button-ghost">Current Account</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+  </div>
+</body>
+</html>
+
+
+
